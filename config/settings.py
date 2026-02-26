@@ -77,8 +77,12 @@ WSGI_APPLICATION = 'config.wsgi.application'
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
+        'ENGINE': 'django.db.backends.postgresql',  # Use PostgreSQL
+        'NAME': 'railway',                           # Database name
+        'USER': 'postgres',                          # Database username
+        'PASSWORD': 'FcryXBDJOJQjkjKbxTNayqrKVCoUivJO',  # Password
+        'HOST': 'yamanote.proxy.rlwy.net',          # Host
+        'PORT': '39171',                             # Port
     }
 }
 
